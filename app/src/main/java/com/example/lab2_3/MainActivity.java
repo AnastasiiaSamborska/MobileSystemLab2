@@ -1,3 +1,4 @@
+// Samborska Anastasiia, lab 4-5 (SET 2), 55936
 package com.example.lab2_3;
 
 import android.os.Bundle;
